@@ -1,0 +1,32 @@
+{
+  "maxCoursesPerSemester": 5,
+  "courses": [
+    {"id": "MATH1", "name": "ریاضی ۱"}, {"id": "MATH2", "name": "ریاضی ۲"}, 
+    {"id": "PHYS1", "name": "فیزیک ۱"}, {"id": "PHYS2", "name": "فیزیک ۲"},
+    {"id": "PROG1", "name": "مبانی برنامه نویسی"}, {"id": "PROG2", "name": "برنامه نویسی پیشرفته"},
+    {"id": "DS", "name": "ساختمان داده"}, {"id": "ALGO", "name": "طراحی الگوریتم"},
+    {"id": "OS", "name": "سیستم عامل"}, {"id": "NET", "name": "شبکه های کامپیوتری"},
+    {"id": "DB", "name": "پایگاه داده"}, {"id": "SE", "name": "مهندسی نرم افزار"},
+    {"id": "AI", "name": "هوش مصنوعی"}, {"id": "TH", "name": "نظریه زبان ها"},
+    {"id": "ARCH", "name": "معماری کامپیوتر"}, {"id": "LOGIC", "name": "مدار منطقی"},
+    {"id": "ENG1", "name": "زبان عمومی"}, {"id": "ENG2", "name": "زبان تخصصی"},
+    {"id": "STAT", "name": "آمار و احتمال"}, {"id": "DISC", "name": "ریاضیات گسسته"},
+    {"id": "CV1", "name": "مبانی بینایی"}, {"id": "SEC", "name": "امنیت شبکه"},
+    {"id": "WEB", "name": "برنامه نویسی وب"}, {"id": "MOBILE", "name": "برنامه نویسی موبایل"},
+    {"id": "COMP", "name": "کامپایلر"}, {"id": "PL", "name": "زبان های برنامه نویسی"},
+    {"id": "TEST", "name": "تست نرم افزار"}, {"id": "PROJ", "name": "پروژه پایانی"},
+    {"id": "INT1", "name": "کارآموزی ۱"}, {"id": "INT2", "name": "کارآموزی ۲"}
+  ],
+  "prerequisites": [
+    ["MATH1", "MATH2"], ["MATH1", "STAT"], ["PHYS1", "PHYS2"], ["PROG1", "PROG2"],
+    ["PROG2", "DS"], ["DS", "ALGO"], ["LOGIC", "ARCH"], ["ARCH", "OS"],
+    ["MATH2", "DISC"], ["DISC", "ALGO"], ["PROG2", "WEB"], ["WEB", "MOBILE"],
+    ["OS", "NET"], ["NET", "SEC"], ["DS", "DB"], ["DB", "SE"],
+    ["ALGO", "AI"], ["ALGO", "TH"], ["TH", "COMP"], ["SE", "PROJ"]
+  ],
+  "conflicts": [
+    ["MATH1", "PHYS1"], ["PROG1", "LOGIC"], ["MATH2", "PHYS2"], ["DS", "STAT"],
+    ["OS", "NET"], ["AI", "TH"], ["WEB", "MOBILE"], ["DB", "SE"],
+    ["COMP", "PROJ"], ["SEC", "NET"]
+  ]
+}
